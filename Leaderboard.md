@@ -12,4 +12,5 @@ On each episode of this environment, the agent must allocate N<sub>f</sub> downl
 
 |Rank| Agent        | Performance| Code | Write-up |
 |--|--------------|-----------------------|----------|----------|
-|0|Round Robin IfTraffic | -3284    | [link](https://github.com/nokia/wireless-suite/blob/master/wireless/agents/round_robin_agent.py) |  | 
+|1|CMAES | -1531    | [link](https://github.com/nokia/wireless-suite/blob/master/wireless/agents/cmaes_agent.py) |  | 
+|2|Round Robin IfTraffic | -3284    | [link](https://github.com/nokia/wireless-suite/blob/master/wireless/agents/round_robin_agent.py) |  | 
