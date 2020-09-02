@@ -12,6 +12,7 @@ On each episode of this environment, the agent must allocate N<sub>f</sub> downl
 
 |Rank| Agent        | Performance| Code | Write-up |
 |--|--------------|-----------------------|----------|----------|
-|1|Bosch | -1461    | [link](https://github.com/nokia/wireless-suite/blob/master/wireless/agents/bosch_agent.py) |  | 
-|2|Proportional Fair Channel Aware | -1729    | [link](https://github.com/nokia/wireless-suite/blob/master/wireless/agents/time_freq_resource_allocation_v0/proportional_fair.py) |  | 
-|3|Round Robin IfTraffic | -3284    | [link](https://github.com/nokia/wireless-suite/blob/master/wireless/agents/time_freq_resource_allocation_v0/round_robin_agent.py) |  | 
+|1|Knapsack | -1377    | [link](https://github.com/nokia/wireless-suite/blob/master/wireless/agents/time_freq_resource_allocation_v0/proportional_fair.py) |  | 
+|2|Bosch | -1461    | [link](https://github.com/nokia/wireless-suite/blob/master/wireless/agents/bosch_agent.py) |  | 
+|3|Proportional Fair Channel Aware | -1729    | [link](https://github.com/nokia/wireless-suite/blob/master/wireless/agents/time_freq_resource_allocation_v0/proportional_fair.py) |  | 
+|4|Round Robin IfTraffic | -3284    | [link](https://github.com/nokia/wireless-suite/blob/master/wireless/agents/time_freq_resource_allocation_v0/round_robin_agent.py) |  | 
